@@ -1,0 +1,5 @@
+{
+  "bail": 1,
+  "verbose": true,
+  "testMatch": ["**/tests/**/*.test1.ts"]
+}
